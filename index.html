@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramez Azami | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<STYle>
+    /* ==============================
+   1. COLOR PALETTE
+============================== */
+
+:root {
+    --primary: #101C2C;
+    --secondary: #64748B;
+    --background: #FFFFFF;
+    --light: #F3F5F8;
+    --border: #DCE2E9;
+    --text: #202B38;
+    --accent: #AEB8C5;
+}
+
+/* ==============================
+   2. RESET & GLOBAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ==============================
+   3. HEADER & NAVIGATION
+============================== */
+
+header {
+    width: 100%;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--primary);
+    text-decoration: none;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--secondary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.contact-btn {
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.contact-btn:hover,
+.btn-primary:hover {
+    background: #263B56;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   4. HERO SECTION
+============================== */
+
+.hero {
+    width: 100%;
+    padding: 95px 0 30px;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.hero-label {
+    color: var(--secondary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.hero-text h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 1.15;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -2px;
+}
+
+.hero-text h1 span {
+    color: var(--secondary);
+}
+
+.hero-text h2 {
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--secondary);
+    margin-top: 18px;
+}
+
+.hero-description {
+    max-width: 510px;
+    margin: 22px 0 30px;
+    color: #697586;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-secondary {
+    border: 1px solid var(--border);
+    color: var(--primary);
+}
+
+.btn-secondary:hover {
+    background: var(--light);
+    border-color: var(--accent);
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 390px;
+    height: 460px;
+    justify-self: end;
+    overflow: hidden;
+    border-radius: 5px;
+    border: 8px solid var(--light);
+    box-shadow: 0 20px 50px rgba(16, 28, 44, 0.10);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 75px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border);
+    color: var(--secondary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* ==============================
+   5. GENERAL SECTION HEADINGS
+============================== */
+
+section:not(.hero) {
+    padding: 90px 0;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}.section-heading > p {
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    color: var(--primary);
+    font-size: 38px;
+    font-weight: 800;
+    margin-top: 8px;
+    letter-spacing: -1px;
+}
+
+.section-heading h2 span {
+    color: var(--secondary);
+}
+
+/* ==============================
+   6. ABOUT SECTION
+============================== */
+
+.about {
+    background: var(--light);
+}
+
+.about-content {
+    max-width: 850px;
+    color: #5F6B7A;
+    font-size: 15px;
+    line-height: 2;
+}
+
+.about-content strong {
+    color: var(--primary);
+}
+
+/* ==============================
+   7. EDUCATION SECTION
+============================== */
+
+#education {
+    background: white;
+}
+
+.education-card {
+    max-width: 750px;
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--primary);
+    border-radius: 5px;
+    background: white;
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    box-shadow: 0 12px 35px rgba(16, 28, 44, 0.08);
+    transform: translateY(-4px);
+}
+
+.education-card h3 {
+    color: var(--primary);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: var(--secondary);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* ==============================
+   8. SKILLS SECTION
+============================== */
+
+.skills {
+    background: var(--light);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 30px 25px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 30px rgba(16, 28, 44, 0.07);
+}
+
+.skill-card h3 {
+    color: var(--primary);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: var(--secondary);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   9. PROJECTS SECTION
+============================== */
+
+#projects {
+    background: white;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    padding: 35px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: white;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16, 28, 44, 0.08);
+}
+
+.project-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    color: var(--secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* ==============================
+   10. CONTACT SECTION
+============================== */
+
+.contact {
+    background: var(--light);
+}
+
+.contact-content {
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.social-links a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* ==============================
+   11. FOOTER
+============================== */
+
+footer {
+    background: var(--primary);
+    padding: 45px 20px;
+    text-align: center;
+    color: white;
+}
+
+.footer-content h3 {
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.footer-content h3 span {
+    color: var(--accent);
+}
+
+.footer-content p {
+    color: #D0D8E2;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-content .copyright {
+    color: #AEB8C5;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+/* ==============================
+   12. TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero-container {
+        gap: 35px;
+    }
+    .nav-links {
+        gap: 14px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ==============================
+   13. MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 650px) {
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .contact-btn {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 55px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 43px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        justify-self: center;
+        width: 85%;
+        max-width: 320px;
+        height: 350px;
+    }
+
+    .hero-bottom {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 45px;
+    }
+
+    section:not(.hero) {
+        padding: 65px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education-card,
+    .project-card,
+    .contact-content {
+        padding: 24px;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-links a {
+        text-align: center;
+    }
+}
+.nav-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #AEB8C5;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #101C2C;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+/* LUXURY NAVIGATION HOVER */
+
+.nav-links a {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 7px;
+    color: #64748B;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #FFFFFF;
+    background: #101C2C;
+    box-shadow: 0 5px 15px rgba(16, 28, 44, 0.18);
+    transform: translateY(-2px);
+}
+/* ==============================
+   LUXURY SECTION DESIGN
+============================== */
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    position: relative;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+}
+
+.section-heading > p {
+    display: inline-block;
+    padding: 6px 14px;
+    background: #F3F5F8;
+    border: 1px solid #DCE2E9;
+    border-radius: 4px;
+    color: #64748B;
+    letter-spacing: 2px;
+}
+
+/* ABOUT BOX */
+
+.about-content {
+    max-width: 100%;
+    background: #FFFFFF;
+    padding: 40px;
+    border: 1px solid #DCE2E9;
+    border-left: 4px solid #101C2C;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(16, 28, 44, 0.05);
+    transition: 0.3s;
+}
+
+.about-content:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(16, 28, 44, 0.09);
+}
+
+/* EDUCATION CARD */
+
+.education-card {
+    position: relative;
+    background: #FFFFFF;
+    padding: 38px;
+    border: 1px solid #DCE2E9;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(16, 28, 44, 0.05);
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(16, 28, 44, 0.10);
+}
+
+/* SKILL CARDS */
+
+.skill-card {
+    position: relative;
+    overflow: hidden;
+    padding: 32px;
+    background: #FFFFFF;
+    border: 1px solid #DCE2E9;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(16, 28, 44, 0.04);
+    transition: all 0.35s ease;
+}
+
+.skill-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: #101C2C;
+    transition: width 0.35s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-7px);
+    border-color: #AEB8C5;
+    box-shadow: 0 18px 35px rgba(16, 28, 44, 0.10);
+}
+
+.skill-card:hover::before {
+    width: 100%;
+}
+
+.skill-card h3 {
+    font-size: 19px;
+    margin-bottom: 14px;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    padding: 40px;
+    background: #FFFFFF;
+    border: 1px solid #DCE2E9;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(16, 28, 44, 0.05);
+    transition: all 0.35s ease;
+}
+
+.project-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 0;
+    background: #101C2C;
+    transition: height 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 40px rgba(16, 28, 44, 0.10);
+}
+
+.project-card:hover::before {
+    height: 100%;
+}
+
+/* CONTACT BOX */
+
+.contact-content {
+    padding: 45px;
+    background: #FFFFFF;
+    border: 1px solid #DCE2E9;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(16, 28, 44, 0.06);
+}
+
+.social-links a {
+    padding: 14px 24px;
+    background: #F8FAFC;
+    border: 1px solid #DCE2E9;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #101C2C;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(16, 28, 44, 0.15);
+}
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(135deg, #101C2C, #263B56);
+    border-top: 3px solid #AEB8C5;
+    padding: 55px 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .about-content,
+    .education-card,
+    .skill-card,
+    .project-card,
+    .contact-content {
+        padding: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+}
+.footer-content .copyright {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    section:not(.hero) {
+        padding: 70px 0;
+    }
+
+    .about-content,
+    .education-card,
+    .skill-card,
+    .project-card,
+    .contact-content {
+        padding: 25px;
+    }
+
+    .education-card::after {
+        display: none;
+    }
+
+    .projects-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</STYle>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#home" class="logo">R<span>.</span>A</a>
+
+                <ul class="nav-links">
+              <li><a href="#home">Home</a></li>
+             <li><a href="#about">About</a></li>
+             <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <a href="#contact" class="contact-btn">Let's Talk</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+
+    <main>
+        <div class="container">
+         <section class="hero" id="home">
+    <div class="hero-container">
+
+        <div class="hero-text">
+            <p class="hero-label">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hello, I'm <br>
+                <span>Ramez Azami</span>
+            </h1>
+
+            <h2>Computer Science Student</h2>
+
+            <p class="hero-description">
+                Passionate about technology, programming,
+                and continuous learning. Exploring ideas
+                and creating my path in the digital world.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">
+                    View My Work
+                </a>
+ 
+              <a href="#" class="btn-secondary"
+   onclick="event.preventDefault(); alert('My CV will be available soon. Please check back later.');">
+    Download CV
+</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="IMG_6412.JPG" alt="Ramez Azami">
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>HERAT, AFGHANISTAN</span>
+        <span>CREATIVE MIND · DIGITAL FUTURE</span>
+    </div>
+</section>
+        </div>
+
+        <!-- ABOUT -->
+
+        <section class="about" id="about">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p>Get to know me</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+
+             <div class="about-content">
+    <p>
+        I am Ramez Azami, a Computer Science student
+        at Hariwa University, Afghanistan. I was born in
+        Agust 2002.
+    </p>
+    <strong>
+        <p>
+I work as a Deputy at Hindukush Bridge ICT Company</p>
+    </strong>
+
+    <p>
+        I am passionate about technology, innovation,
+        and continuous learning. My main areas of interest include:
+    </p>
+
+    <p>
+        Web Development | Programming |
+        Artificial Intelligence | Financial Markets
+    </p>
+
+    <p>
+        I enjoy exploring new technologies, developing my skills,
+        and expanding my knowledge. My goal is to grow professionally,
+        gain valuable experience, and contribute to the world of technology.
+    </p>
+</div>
+
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section id="education">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p>My academic background</p>
+                    <h2>My <span>Education</span></h2>
+                </div>
+
+                <div class="education-card">
+                    <h3>Computer Science</h3>
+                    <p> Hariwa University </p>
+                    <strong>
+                        <p>Herat Afghanistan</p>
+                     
+                    </strong>
+                    <p>
+                        Studied Computer Science and developed an interest
+                        in programming, computer systems, and technology.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+
+        <section class="skills" id="skills">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p>What I am learning</p>
+                    <h2>My <span>Skills</span></h2>
+                </div>
+
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Web page structure and content.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Website styling and responsive design.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Programming</h3>
+                        <p>Learning programming concepts and logic.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Computer Skills</h3>
+                        <p>General computer knowledge and applications.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Communication</h3>
+                        <p>Communication and teamwork.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Network</h3>
+                      <p>Learning network fundamentals, TCP/IP, LAN, WAN, and network configuration.</p>
+                    </div>
+                    
+
+                </div>
+
+            </div>
+        </section>
+
+      <!-- PROJECTS -->
+
+<section id="projects">
+    <div class="container">
+
+        <div class="section-heading">
+            <p>My Work & Creations</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A personal portfolio website designed to showcase
+                    my academic background, interests, skills, and
+                    professional goals.
+                </p>
+                <span>HTML | CSS | Web Design</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Future Projects</h3>
+                <p>
+                    I am continuously learning and working towards
+                    developing new projects in programming,
+                    web development, and technology.
+                </p>
+                <span>Learning | Development | Innovation</span>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+     <!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <p>Let's Connect</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-content">
+
+            <p>
+                I would love to connect with people,
+                exchange ideas, and explore new opportunities.
+            </p>
+
+            <div class="social-links">
+
+          
+            <a href="mailto:ramezkhan1321@gmail.com">
+    Email
+</a>
+
+                <a href="https://linkedin.com/in/ramez-azami-086175367"
+                   target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="https://x.com/ramezkha4n?s=11"
+                   target="_blank">
+                    X (Twitter)
+                </a>
+
+                <a href="https://github.com/ramez-azami?tab=repositories"
+                   target="_blank">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    </main>
+
+   <!-- FOOTER -->
+
+<footer>
+    <div class="footer-content">
+
+        <h3>Ramez<span>Azami</span></h3>
+
+        <p>
+            Computer Science Student | Technology Enthusiast
+        </p>
+
+        <p class="copyright">
+            © 2026 Ramez Azami. All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+</body>
+</html>
